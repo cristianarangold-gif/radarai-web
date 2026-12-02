@@ -527,3 +527,14 @@ nota: Google nombra a España en la ampliación a 30 países europeos. Itinerari
 comprobado: 2026-11-17
 fuentes: https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/
 noticia: /noticias/google-ask-maps-espana-itinerarios/
+
+## Ask Family Link (asistente con Gemini en Family Link)
+id: ask-family-link
+empresa: google
+eeuu: si
+ue: no
+es: no
+nota: Google lo lanza en EE. UU. y en inglés; dice que llegará a más mercados e idiomas, sin fechas ni países.
+comprobado: 2026-12-02
+fuentes: https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/
+noticia: /noticias/google-ask-family-link-control-parental/
