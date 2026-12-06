@@ -401,16 +401,17 @@ nota: Volvió al Espacio Económico Europeo el 13 de julio de 2026. Depende del 
 comprobado: 2026-11-04
 fuentes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes, https://web.archive.org/web/20261103175827/https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 
-## Dots de ChatGPT en el plan Pro
+## Dots de ChatGPT
 id: chatgpt-dots
 empresa: openai
 ficha: chatgpt
 eeuu: si
-ue: no
-es: no
-nota: Se despliega en Pro para mayores de 18 años fuera del Espacio Económico Europeo, Suiza y Reino Unido. Business Premium depende de la región.
-comprobado: 2026-11-04
-fuentes: https://help.openai.com/en/articles/20001530-getting-started-with-your-dot, https://web.archive.org/web/20261026211725/https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
+ue: si
+es: si
+nota: Desde el 2 de diciembre de 2026 en Plus, Pro y Business, y activados por defecto en Enterprise. ChatGPT Wallet solo está en EE. UU.
+comprobado: 2026-12-05
+fuentes: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt, https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
+noticia: /noticias/openai-dots-chatgpt-plus-espana-ue/
 
 ## Historial del ordenador en ChatGPT
 id: chatgpt-computer-history
