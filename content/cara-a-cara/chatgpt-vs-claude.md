@@ -1,7 +1,7 @@
 titulo: ChatGPT vs Claude 2026: diferencias, precios y cuál elegir
 descripcion: ¿ChatGPT o Claude? Comparamos sus planes y precios, qué hace mejor cada uno, sus límites y su privacidad para que elijas el asistente que encaja contigo.
 fecha: 2026-10-07
-actualizado: 2026-10-20
+actualizado: 2026-12-07
 herramientas: chatgpt, claude
 respuesta: Si quieres una sola herramienta para casi todo, con imágenes, voz y planes en euros desde 8 €/mes, elige ChatGPT. Si lo que más haces es escribir y trabajar con documentos largos, o prefieres que tus chats solo sirvan para entrenar si das permiso, Claude encaja mejor.
 elige_1: quieres un asistente para casi todo, también para crear imágenes y hablar por voz | buscas un plan de pago barato en euros (Go, 8 €/mes) | te interesa la investigación avanzada, con informes y fuentes
@@ -20,15 +20,15 @@ Los dos permiten empezar gratis y, desde España, **los dos muestran sus precios
 |---|---|---|
 | Gratis | 0 € | 0 € |
 | Plan de entrada | Go: 8 €/mes | — |
-| Plan principal | Plus: 23 €/mes | Pro: 18 €/mes (15 €/mes con pago anual) |
-| Uso intensivo | Pro: desde 103 €/mes | Max: desde 90 €/mes |
+| Plan principal | Plus: 23 €/mes | Pro: 21,78 €/mes (217,80 €/año con pago anual) |
+| Uso intensivo | Pro: desde 103 €/mes | Max: desde 108,90 €/mes |
 | Equipos | Business, por usuario (desde 2 usuarios) | Team Standard: 21,04 €/usuario/mes (18 € con pago anual) |
 
 Precios de las páginas oficiales, comprobados el 6 de octubre de 2026.
 
-La gran diferencia está en el escalón más bajo. ChatGPT tiene un plan intermedio, **Go**, que por 8 €/mes amplía los mensajes con herramientas, las cargas de archivos, las imágenes, la voz y la memoria; OpenAI advierte de que este plan puede incluir anuncios. Claude no tiene un plan equivalente: del gratuito se pasa directamente a **Pro**. En el plan principal, ChatGPT Plus cuesta 23 € al mes y Claude Pro, 18 € al mes (15 € con pago anual): Claude Pro sale algo más barato.
+La gran diferencia está en el escalón más bajo. ChatGPT tiene un plan intermedio, **Go**, que por 8 €/mes amplía los mensajes con herramientas, las cargas de archivos, las imágenes, la voz y la memoria; OpenAI advierte de que este plan puede incluir anuncios. Claude no tiene un plan equivalente: del gratuito se pasa directamente a **Pro**. En el plan principal, ChatGPT Plus cuesta 23 € al mes y Claude Pro, 21,78 € al mes (217,80 € al año con pago anual): Claude Pro sale algo más barato.
 
-En la parte alta, los dos tienen planes para uso muy intensivo: ChatGPT Pro, desde 103 €/mes, y Claude Max, que multiplica por 5 o por 20 el uso de Pro desde 90 €/mes. Solo compensan a quien usa la IA muchas horas al día.
+En la parte alta, los dos tienen planes para uso muy intensivo: ChatGPT Pro, desde 103 €/mes, y Claude Max, que multiplica por 5 o por 20 el uso de Pro desde 108,90 €/mes. Solo compensan a quien usa la IA muchas horas al día.
 
 ## Qué incluye el plan gratuito
 
@@ -84,7 +84,7 @@ Claude tiene fama de escribir con un estilo natural y de respetar bien el tono y
 
 ### ¿Cuál es más barato?
 
-Para empezar, los dos son gratis. En el pago, el plan más barato es ChatGPT Go (8 €/mes). En el plan principal, Claude Pro cuesta 18 €/mes (15 €/mes con pago anual) y ChatGPT Plus, 23 €/mes. Precios comprobados el 20 de octubre de 2026.
+Para empezar, los dos son gratis. En el pago, el plan más barato es ChatGPT Go (8 €/mes). En el plan principal, Claude Pro cuesta 21,78 €/mes (217,80 €/año con pago anual) y ChatGPT Plus, 23 €/mes. Precios comprobados el 7 de diciembre de 2026.
 
 ### ¿Cuál cuida más la privacidad?
 
