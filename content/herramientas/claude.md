@@ -1,11 +1,11 @@
 titulo: Claude de Anthropic: planes, precios y para qué destaca
 descripcion: Análisis de Claude, el asistente de Anthropic: planes Free, Pro, Max, Ultra y Team, precios, funciones, privacidad y alternativas en 2026.
 fecha: 2026-10-06
-actualizado: 2026-11-23
+actualizado: 2026-12-07
 web: https://claude.ai/
 plataforma: Web, iOS, Android, Windows y macOS
 precio_desde: 0 €
-plan_pago: Pro 18 €/mes
+plan_pago: Pro 21,78 €/mes
 ideal_para: Escribir y documentos
 veredicto: Una de las mejores opciones para escribir y trabajar con documentos; Pro es la elección lógica si lo usas a diario o quieres Claude Code.
 fuentes: https://claude.com/pricing
@@ -26,14 +26,14 @@ Es especialmente recomendable para:
 
 ## Planes y precios
 
-Desde España, la página oficial de Anthropic muestra los precios en euros (comprobado el 23 de noviembre de 2026; los planes Team, el 20 de octubre de 2026):
+Desde España, la página oficial de Anthropic muestra los precios en euros con el IVA del 21 % incluido (planes individuales comprobados el 7 de diciembre de 2026; los planes Team, el 20 de octubre de 2026):
 
 | Plan | Precio | Para quién |
 |---|---|---|
 | Free | 0 € | Uso diario moderado |
-| Pro | 18 €/mes o 15 €/mes con pago anual (180 €/año) | Uso profesional individual |
-| Max | 90 €/mes | Uso muy intensivo (5 veces el uso de Pro) |
-| Ultra | 180 €/mes | Sesiones largas (10 veces el uso semanal de Pro) |
+| Pro | 21,78 €/mes o 217,80 €/año con pago anual | Uso profesional individual |
+| Max | 108,90 €/mes | Uso muy intensivo (5 veces el uso de Pro) |
+| Ultra | 217,80 €/mes | Sesiones largas (10 veces el uso semanal de Pro) |
 | Team Standard | 21,04 €/usuario/mes o 18 € con pago anual | Equipos |
 | Team Premium | 105,23 €/usuario/mes o 90 € con pago anual | Equipos con uso intensivo |
 | Enterprise | 20 $/usuario/mes + uso a precio de API | Grandes organizaciones |
@@ -97,7 +97,7 @@ Comparamos todas por tareas en [la mejor IA para productividad](/mejor-ia-para-p
 
 ## Veredicto
 
-Claude es una de las mejores opciones para **escribir y trabajar con documentos**, con un plan gratuito suficiente para empezar. **Pro (18 €/mes, 15 € con pago anual)** es la elección lógica si lo usas a diario o quieres Claude Code. Max solo tiene sentido si chocas con los límites de Pro de forma habitual. Si necesitas generar imágenes o vives en el ecosistema de Google o Microsoft, quizá te encaje mejor otra herramienta.
+Claude es una de las mejores opciones para **escribir y trabajar con documentos**, con un plan gratuito suficiente para empezar. **Pro (21,78 €/mes o 217,80 €/año con pago anual, IVA incluido)** es la elección lógica si lo usas a diario o quieres Claude Code. Max solo tiene sentido si chocas con los límites de Pro de forma habitual. Si necesitas generar imágenes o vives en el ecosistema de Google o Microsoft, quizá te encaje mejor otra herramienta.
 
 ## Preguntas frecuentes
 
@@ -107,7 +107,7 @@ Sí. El plan Free permite chatear, buscar en la web, crear archivos y usar memor
 
 ### ¿Cuánto cuesta Claude Pro?
 
-18 € al mes con pago mensual o 180 € al año (15 €/mes) con pago anual, según la página oficial vista desde España el 20 de octubre de 2026. En dólares, el precio es de 20 $ al mes.
+21,78 € al mes con pago mensual o 217,80 € al año con pago anual, IVA del 21 % incluido, según la página oficial vista desde España el 7 de diciembre de 2026. En dólares, el precio es de 20 $ al mes.
 
 ### ¿Claude usa mis conversaciones para entrenar sus modelos?
 
