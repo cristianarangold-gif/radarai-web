@@ -1,7 +1,7 @@
 titulo: ChatGPT en España: planes, precios en euros y cuál elegir
 descripcion: Análisis de ChatGPT en 2026: planes Gratis, Go, Plus y Pro con precios en euros, funciones, límites, privacidad y alternativas.
 fecha: 2026-10-06
-actualizado: 2026-10-20
+actualizado: 2026-12-09
 web: https://chatgpt.com/
 plataforma: Web, iOS, Android, Windows y macOS
 precio_desde: 0 €
@@ -9,6 +9,7 @@ plan_pago: 8–23 €/mes
 ideal_para: Uso general
 veredicto: La opción más completa para quien quiere una sola herramienta para casi todo; Plus (23 €/mes) es el plan razonable para uso profesional.
 fuentes: https://chatgpt.com/es-ES/pricing/
+    https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
 
 ChatGPT es el asistente de inteligencia artificial de OpenAI y, para muchas personas, la puerta de entrada a la IA generativa. Sirve para conversar, redactar y corregir textos, resumir documentos, analizar datos, generar imágenes, programar y, en los planes de pago, delegar tareas más largas a agentes. En esta ficha repasamos qué ofrece cada plan con los precios que OpenAI muestra para España, qué límites tiene la versión gratuita y en qué casos compensa pagar.
 
@@ -37,7 +38,7 @@ Precios mostrados en la página oficial de precios de ChatGPT para España (comp
 
 Algunos detalles importantes de cada plan, según la propia OpenAI:
 
-- **Gratis** incluye chats de texto ilimitados con GPT-6 (sujetos a medidas contra abusos), pero limita las cargas de archivos, la creación de imágenes, el modo de voz, la investigación avanzada, la memoria y el acceso a Codex.
+- **Gratis** incluye chats de texto ilimitados con GPT-5.6 Luna (según la ayuda de OpenAI a 9 de diciembre de 2026, aunque la página de precios lo anuncia como «GPT-6»; sujetos a medidas contra abusos), pero limita las cargas de archivos, la creación de imágenes, el modo de voz, la investigación avanzada, la memoria y el acceso a Codex.
 - **Go** amplía mensajes con herramientas, cargas, imágenes, voz y memoria. OpenAI advierte de que este plan puede incluir anuncios.
 - **Plus** añade los modelos de razonamiento avanzado de la familia GPT-6, la investigación avanzada, los proyectos, las tareas programadas, los GPT personalizados, un uso ampliado de Codex y ChatGPT Work en escritorio, web y móvil.
 - **Pro** ofrece tres niveles de uso, el razonamiento «Pro» con GPT-6 Astra, sesiones más largas de Codex y ChatGPT Work, un agente siempre disponible llamado Dot y creación de imágenes ilimitada.
@@ -101,7 +102,7 @@ ChatGPT sigue siendo la opción más completa para quien quiere **una sola herra
 
 ### ¿ChatGPT es gratis?
 
-Sí, hay un plan gratuito con chats de texto ilimitados con GPT-6, aunque con límites en archivos, imágenes, voz e investigación avanzada.
+Sí, hay un plan gratuito con chats de texto ilimitados con GPT-5.6 Luna, aunque con límites en archivos, imágenes, voz e investigación avanzada.
 
 ### ¿Cuánto cuesta ChatGPT Plus en España?
 
