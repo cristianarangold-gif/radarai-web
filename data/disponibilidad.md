@@ -539,3 +539,15 @@ nota: Google lo lanza en EE. UU. y en inglés; dice que llegará a más mercados
 comprobado: 2026-12-02
 fuentes: https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/
 noticia: /noticias/google-ask-family-link-control-parental/
+
+## Skydive (uso rápido del ordenador en ChatGPT para Mac)
+id: chatgpt-skydive
+empresa: openai
+ficha: chatgpt
+eeuu: si
+ue: no
+es: no
+nota: Solo en la app para macOS: Pro fuera del EEE, Reino Unido y Suiza, y Business Premium en todo el mundo. Windows y Pro en esas zonas, «pronto».
+comprobado: 2026-12-15
+fuentes: https://openai.com/index/meet-skydive
+noticia: /noticias/openai-skydive-controla-mac-voz/
