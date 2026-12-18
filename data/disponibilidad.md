@@ -551,3 +551,14 @@ nota: Solo en la app para macOS: Pro fuera del EEE, Reino Unido y Suiza, y Busin
 comprobado: 2026-12-15
 fuentes: https://openai.com/index/meet-skydive
 noticia: /noticias/openai-skydive-controla-mac-voz/
+
+## Inkling Interaction (playground de Thinking Machines)
+id: inkling-interaction
+empresa: thinkingmachines
+eeuu: si
+ue: no
+es: no
+nota: Vista previa gratuita solo para mayores de 18 años físicamente en EE. UU., con pago verificado. La API, por lista de espera.
+comprobado: 2026-12-18
+fuentes: https://thinkingmachines.ai/news/inkling-interaction/ https://thinkingmachines.ai/legal/inkling-interaction-preview-addendum/
+noticia: /noticias/thinking-machines-inkling-interaction-tiempo-real/
